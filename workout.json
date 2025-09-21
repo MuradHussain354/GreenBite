@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Push Ups",
+    "bodyPart": "arms",
+    "equipment": "none",
+    "difficulty": "low",
+    "image": "images/pushup.webp",
+    "description": "A basic upper body exercise that strengthens the chest, shoulders, and triceps.",
+    "time": 30
+  },
+  {
+    "name": "Bicep Curls",
+    "bodyPart": "arms",
+    "equipment": "dumbbells",
+    "difficulty": "medium",
+    "image": "images/bicepcurls.webp",
+    "description": "Targets the biceps using dumbbells.",
+    "time": 40
+  },
+  {
+    "name": "Squats",
+    "bodyPart": "legs",
+    "equipment": "none",
+    "difficulty": "low",
+    "image": "images/squats.webp",
+    "description": "Strengthens thighs, hips, and buttocks.",
+    "time": 30
+  },
+  {
+    "name": "Lunges",
+    "bodyPart": "legs",
+    "equipment": "none",
+    "difficulty": "medium",
+    "image": "images/lunges.avif",
+    "description": "Improves balance and leg strength.",
+    "time": 40
+  },
+  {
+    "name": "Burpees",
+    "bodyPart": "full body",
+    "equipment": "none",
+    "difficulty": "hard",
+    "image": "images/burpees.jpg",
+    "description": "A high-intensity exercise that works the entire body.",
+    "time": 45
+  },
+  {
+    "name": "Deadlifts",
+    "bodyPart": "full body",
+    "equipment": "dumbbells",
+    "difficulty": "hard",
+    "image": "images/deadlifts.webp",
+    "description": "Builds strength in legs, back, and core.",
+    "time": 50
+  }
+]

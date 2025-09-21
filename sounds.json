@@ -1,0 +1,16 @@
+{
+  "sounds": [
+    {
+      "name": "Forest Stream",
+      "file": "sounds/forest.mp3"
+    },
+    {
+      "name": "Rain",
+      "file": "sounds/rain.mp3"
+    },
+    {
+      "name": "Ocean Waves",
+      "file": "sounds/waves.mp3"
+    }
+  ]
+}

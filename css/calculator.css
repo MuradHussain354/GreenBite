@@ -1,0 +1,409 @@
+/* =========================
+   General Reset
+   ========================= */
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* ensures full height layout */
+}
+
+main {
+  flex: 1; /* pushes footer down */
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 15px;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 45px;
+  font-size: 14px;
+}
+
+.logo-img {
+  height: 100px;
+  width: auto;
+}
+
+.navbar nav ul {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar nav ul li a {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #333;
+  text-decoration: none;
+}
+
+/* Hamburger Menu */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  width: 30px;
+  height: 22px;
+  justify-content: space-between;
+  z-index: 1100;
+}
+
+.hamburger span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background: #333;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Active Hamburger Animation */
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translateY(8px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translateY(-8px);
+}
+
+/* Mobile Nav Menu (hidden by default) */
+.navbar nav {
+  transition: max-height 0.4s ease-in-out;
+  overflow: hidden;
+}
+
+.navbar nav ul {
+  flex-direction: row;
+}
+
+/* =========================
+   Calculator Hero Section
+/* =========================
+   Calculator Hero Section
+   ========================= */
+.calc-hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  background: #f8fdf9;
+  flex: 1;
+}
+
+.calc-hero-container {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  width: 100%;
+  gap: 40px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.calc-hero-text {
+  flex: 1;
+  min-width: 320px;
+}
+
+.calc-heading {
+  font-size: 2.5rem;
+  color: #2c7a4b;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+#calc-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#calc-form label {
+  font-weight: 600;
+  color: #333;
+}
+
+#calc-form input,
+#calc-form select {
+  padding: 10px;
+  font-size: 1rem;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  transition: border-color 0.3s ease;
+}
+
+#calc-form input:focus,
+#calc-form select:focus {
+  border-color: #2c7a4b;
+  outline: none;
+}
+
+.calc-btn {
+  margin: 20px auto 0;
+  padding: 12px 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #fff;
+  background: #2c7a4b;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: block;
+}
+
+.calc-btn:hover {
+  background: #45a163;
+  box-shadow: 0 0 15px rgba(44, 122, 75, 0.5);
+}
+
+.calc-hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  min-width: 300px;
+}
+
+.calc-hero-image img {
+  max-width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   Results Section
+   ========================= */
+.calc-results {
+  text-align: center;
+  padding: 50px 20px;
+  background: #ffffff;
+}
+
+.calc-results-heading {
+  font-size: 2rem;
+  color: #2c7a4b;
+  margin-bottom: 20px;
+}
+
+.calc-results p {
+  font-size: 1.1rem;
+  margin: 8px 0;
+}
+
+/* =========================
+   Explore More Section
+   ========================= */
+.calc-explore {
+  padding: 60px 20px;
+  background: #f0f9f3;
+  text-align: center;
+}
+
+.calc-explore-heading {
+  font-size: 2rem;
+  color: #2c7a4b;
+  margin-bottom: 30px;
+}
+
+.calc-explore-list {
+  list-style: decimal inside;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0;
+  text-align: left;
+}
+
+.calc-explore-item {
+  font-size: 1.1rem;
+  margin: 15px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.calc-explore-item button {
+  padding: 8px 18px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: #fff;
+  background: #2c7a4b;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.calc-explore-item button:hover {
+  background: #45a163;
+  box-shadow: 0 0 10px rgba(44, 122, 75, 0.4);
+}
+
+
+/* =========================
+   Footer
+   ========================= */
+.footer {
+  width: 100%;
+  background: #0b2d20;
+  color: #fff;
+  margin: 0;
+  padding: 40px 0 20px;
+  box-sizing: border-box;
+  margin-top: auto;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-social {
+  flex: 1;
+  text-align: left;
+}
+
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  margin: 0 10px 0 0;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.footer-social img {
+  width: 22px;
+  height: 22px;
+  margin-right: 6px;
+  filter: brightness(0) invert(1);
+  transition: transform 0.3s ease;
+}
+
+.footer-social a:hover {
+  color: #00c878;
+}
+
+.footer-social a:hover img {
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  flex: 1;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.footer-newsletter {
+  flex: 1;
+  text-align: right;
+  padding-right: 20px;
+}
+
+.footer-newsletter h3 {
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.footer-newsletter form {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.footer-newsletter input {
+  padding: 8px 14px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  width: 200px;
+}
+
+.footer-newsletter button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 25px;
+  background: #00c878;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(0,200,120,0.5);
+}
+
+.footer-newsletter button:hover {
+  background: #008f56;
+  box-shadow: 0 0 20px rgba(0,200,120,0.8);
+}
+
+#newsletter-msg {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: #ccc;
+  text-align: right;
+  display: block;
+}
+
+/* =========================
+   Responsive
+   ========================= */
+@media (max-width: 768px) {
+  .navbar nav {
+    position: absolute;
+    top: 60px;
+    right: 15px;
+    width: 220px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    display: none;
+    flex-direction: column;
+    text-align: right;
+    padding: 15px;
+  }
+
+  .navbar nav ul {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .navbar nav.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-newsletter {
+    text-align: center;
+    padding-right: 0;
+  }
+}

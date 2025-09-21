@@ -1,0 +1,127 @@
+[
+  {
+    "id": 1,
+    "title": "Avocado Toast",
+    "category": "breakfast",
+    "img": "images/Avacadotoast.jpg",
+    "desc": "Crispy toast topped with creamy avocado and spices.",
+    "ingredients": ["2 slices whole grain bread", "1 avocado", "Salt", "Pepper", "Chili flakes"],
+    "steps": [
+      "Toast the bread until crispy.",
+      "Mash avocado with salt, pepper, and chili flakes.",
+      "Spread avocado mix on toast and serve."
+    ],
+    "nutrition": { "calories": 250, "protein": "6g", "carbs": "28g", "fat": "12g" }
+  },
+  {
+    "id": 2,
+    "title": "Oatmeal Bowl",
+    "category": "breakfast",
+    "img": "images/OatmealBowl.jpg",
+    "desc": "Warm oats with fruits and nuts for a hearty breakfast.",
+    "ingredients": ["1 cup oats", "2 cups milk", "Banana slices", "Almonds", "Honey"],
+    "steps": [
+      "Cook oats with milk until soft.",
+      "Top with banana slices, almonds, and honey.",
+      "Serve warm."
+    ],
+    "nutrition": { "calories": 300, "protein": "10g", "carbs": "45g", "fat": "8g" }
+  },
+  {
+    "id": 3,
+    "title": "Greek Yogurt Parfait",
+    "category": "breakfast",
+    "img": "images/GreekYogurtparfait.jpg",
+    "desc": "Layers of yogurt, fruits, and granola.",
+    "ingredients": ["1 cup Greek yogurt", "Granola", "Mixed berries", "Honey"],
+    "steps": [
+      "Layer yogurt, granola, and berries in a glass.",
+      "Drizzle honey on top.",
+      "Serve chilled."
+    ],
+    "nutrition": { "calories": 200, "protein": "12g", "carbs": "22g", "fat": "6g" }
+  },
+  {
+    "id": 4,
+    "title": "Quinoa Salad",
+    "category": "lunch",
+    "img": "images/QuinoaSalad.jpg",
+    "desc": "Light salad with quinoa, veggies, and lemon dressing.",
+    "ingredients": ["1 cup quinoa", "Cucumber", "Tomato", "Olive oil", "Lemon juice"],
+    "steps": [
+      "Cook quinoa and let it cool.",
+      "Mix with chopped veggies.",
+      "Add olive oil and lemon dressing."
+    ],
+    "nutrition": { "calories": 350, "protein": "12g", "carbs": "50g", "fat": "10g" }
+  },
+  {
+    "id": 5,
+    "title": "Grilled Chicken Wrap",
+    "category": "lunch",
+    "img": "images/GrilledChickenWrap.jpg",
+    "desc": "Whole grain wrap filled with grilled chicken and veggies.",
+    "ingredients": ["Whole grain tortilla", "Grilled chicken", "Lettuce", "Tomato", "Hummus"],
+    "steps": [
+      "Lay out tortilla and spread hummus.",
+      "Add grilled chicken and veggies.",
+      "Wrap and serve."
+    ],
+    "nutrition": { "calories": 400, "protein": "25g", "carbs": "35g", "fat": "15g" }
+  },
+  {
+    "id": 6,
+    "title": "Veggie Stir Fry",
+    "category": "lunch",
+    "img": "images/stirfry.jpg",
+    "desc": "Mixed vegetables stir fried in light soy sauce.",
+    "ingredients": ["Broccoli", "Carrots", "Bell peppers", "Soy sauce", "Garlic"],
+    "steps": [
+      "Heat pan with oil.",
+      "Add garlic and vegetables.",
+      "Stir fry with soy sauce until tender."
+    ],
+    "nutrition": { "calories": 280, "protein": "8g", "carbs": "35g", "fat": "10g" }
+  },
+  {
+    "id": 7,
+    "title": "Grilled Salmon",
+    "category": "dinner",
+    "img": "images/GrilledSalmon.webp",
+    "desc": "Perfectly grilled salmon with herbs.",
+    "ingredients": ["Salmon fillet", "Olive oil", "Garlic", "Lemon", "Herbs"],
+    "steps": [
+      "Season salmon with herbs and garlic.",
+      "Grill until cooked through.",
+      "Serve with lemon wedges."
+    ],
+    "nutrition": { "calories": 450, "protein": "40g", "carbs": "5g", "fat": "28g" }
+  },
+  {
+    "id": 8,
+    "title": "Veggie Pasta",
+    "category": "dinner",
+    "img": "images/VeggiePasta.jpg",
+    "desc": "Pasta tossed with sautéed vegetables and olive oil.",
+    "ingredients": ["Whole grain pasta", "Zucchini", "Tomato", "Garlic", "Olive oil"],
+    "steps": [
+      "Cook pasta until al dente.",
+      "Sauté vegetables with garlic.",
+      "Mix pasta with veggies and olive oil."
+    ],
+    "nutrition": { "calories": 380, "protein": "14g", "carbs": "60g", "fat": "10g" }
+  },
+  {
+    "id": 9,
+    "title": "Lentil Soup",
+    "category": "dinner",
+    "img": "images/LentilSoup.jpg",
+    "desc": "Hearty soup made with lentils and vegetables.",
+    "ingredients": ["Lentils", "Carrots", "Celery", "Onion", "Vegetable broth"],
+    "steps": [
+      "Cook lentils in broth.",
+      "Add vegetables and simmer.",
+      "Season and serve warm."
+    ],    "nutrition": { "calories": 320, "protein": "18g", "carbs": "45g", "fat": "5g" }
+  }
+]

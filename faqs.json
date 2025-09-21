@@ -1,0 +1,20 @@
+{
+  "faqs": [
+    {
+      "q": "How can I contribute a recipe or article to GreenBite?",
+      "a": "We welcome contributions! Email us a short pitch and sample content at contributions@greenbite.example and we'll respond with guidelines."
+    },
+    {
+      "q": "Do you offer personalized meal plans?",
+      "a": "Yes — we provide customized meal plans via our coaching service. Visit the 'Calculator' and 'Contact' pages to request a consultation."
+    },
+    {
+      "q": "How is my personal data handled?",
+      "a": "This demo stores the form submission locally in your browser. For a production site you'd store it on a server and follow a privacy policy."
+    },
+    {
+      "q": "Can I remove my saved feedback from localStorage?",
+      "a": "Yes — open your browser DevTools → Application → Local Storage → remove the 'feedbackList' key. We can add a UI button to clear feedback if you want."
+    }
+  ]
+}
